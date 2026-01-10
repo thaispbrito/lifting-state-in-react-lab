@@ -24,6 +24,8 @@ export default defineConfig([
     },
     rules: {
       'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      'react/prop-types': 'off', // added this line
+      'react/no-unescaped-entities': 'off', // added this line
     },
   },
 ])
